@@ -53,3 +53,7 @@ Diese Teile der Daten dürfen fehlen, dann entfallen ihre Seiten: `alter`, `genr
 Viele Maße und Zeiten stammen aus der Design-Studie
 [spotify-wrapped-design-language](https://github.com/Dhaiwat10/spotify-wrapped-design-language) von Dhaiwat10.
 Ihr Code ist hier nicht enthalten.
+
+## Lizenz
+
+[MIT](LICENSE)
